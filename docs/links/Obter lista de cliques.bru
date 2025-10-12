@@ -1,0 +1,19 @@
+meta {
+  name: Obter lista de cliques
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3333/api/links
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDFLN0Q4UThKNlROUDRGWllRUlhSMzA3UEsiLCJleHAiOjE3NjAzOTQ2MTksImlhdCI6MTc2MDMwODIxOX0.Jq2e_kiPL0wpm4CrYrwmgBA4awkEZMCIswv2PkdANnQ
+}
+
+settings {
+  encodeUrl: true
+}

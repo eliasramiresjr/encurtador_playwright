@@ -31,7 +31,7 @@ test.describe('DELETE /link/:id', () => {
         console.log(linkId)
 
         const response = await links.removeLink(linkId, token)
-        expect(response.status()).toBe(400)//O correto seria 404 API bugada com codigo 400
+        expect(response.status()).toBe(404)
 
         const body = await response.json()
         expect(body.message).toBe('Link não encontrado')

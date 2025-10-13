@@ -1,0 +1,19 @@
+meta {
+  name: Remove um link encurtado
+  type: http
+  seq: 3
+}
+
+delete {
+  url: http://localhost:3333/api/links/01K7DEMWW8EP8EQSZGPWKTXNPQ
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDFLNktLMUVKVzFXUkFEWEZSWjQwRzIzTlYiLCJleHAiOjE3NjA0MDA3NTYsImlhdCI6MTc2MDMxNDM1Nn0.UudmZ9zDJwfwwvGr71_txGf4IYg5J0q6oYDCb_s2_M8
+}
+
+settings {
+  encodeUrl: true
+}
